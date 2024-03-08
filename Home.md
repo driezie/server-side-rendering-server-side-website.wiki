@@ -36,10 +36,12 @@ Informatie hierover
 # 2. Ontwerpen ✏️
 
 ## Schetsen
-## Breakdownschetsen
-### Mobiel
-### Tablet
 ### Desktop
+![Screenshot 2024-03-08 at 13 01 50](https://github.com/driezie/server-side-rendering-server-side-website/assets/80174866/7d2d13e0-7754-4f26-9972-09f8727a0a40)
+
+### ULM-diagram
+![Screenshot 2024-03-08 at 13 01 10](https://github.com/driezie/server-side-rendering-server-side-website/assets/80174866/81c6b6da-ce75-4d4c-859d-4745636291ea)
+
 
 ## Wireflow interactie schetsen
 
