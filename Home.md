@@ -102,7 +102,7 @@ Bij deze werklog heb ik een dagelijkse bericht vermeld op welke dag wat ik heb i
 # Logs
 
 ## Dag 4 t/m 8 | Datum 04-03-24 t/m 08-02-24
-> Geen commit beschikbaar
+> Schetsen gemaakt en uitgewerkt, hosting laten werken, issue gefixed
 
 In deze hebben ik, mijn groepje en de opdrachtgever een gesprek gehouden over waar de website
 over gaat en wat de belangrijke dingen zijn om onthouden. Hierbij hebben we een briefing gemaakt en
@@ -128,24 +128,20 @@ een fix uitgevoerd.
 - [x] Issue met gebruikers gefixed in de database samen met Suus. (**Issue 1:** Language inside [story](https://fdnd-agency.directus.app/admin/content/tm_story) instead of in [playlist](https://fdnd-agency.directus.app/admin/content/tm_playlist). **Issue 2:** Audio voice settings instead of inside the profile of the audio speaker)
 
 ## Dag 11 | Datum 11-03-24
-> Geen commit beschikbaar
+> Issue opgekost, Fetch probleem fix, styling aangepast, componenten gemaakt
+Vandaag heb ik een nieuw probleem gevonden in het datamodel. Ik kon de verbanden tussen de verhalen en de afspeellijsten niet zien. Ik ging ervan uit dat dit te maken had met rechtenproblemen, en dat bleek uiteindelijk ook zo te zijn. Samen met [Justus](https://github.com/ju5tu5) heb ik naar het probleem gekeken en het opgelost. Het verbaasde me wel dat de rest van mijn team met dezelfde database werkte, maar niemand had gemeld dat dit niet werkte, terwijl het een cruciaal probleem was.
 
-Vandaag heb ik gewerkt aan de styling van de website
+Nadat ik dit had opgelost, heb ik op school wat functies toegevoegd voor de URL-structuur, zodat je nu vanuit de afspeellijsten naar het verhaal kunt gaan door de afspeellijst-slug en vervolgens de verhaal-slug toe te voegen. Dit zorgt ervoor dat de URL van de pagina er beter uitziet en overzichtelijker is. Dit was ook een van de belangrijke punten die ik wilde afronden.
+
+Thuis heb ik verder gewerkt aan de vormgeving van de pagina, zodat alles er goed uitzag. Ik heb CSS-code hergebruikt om mijn verhalen en afspeellijsten te stylen door CSS-eigenschappen te hergebruiken en hiervan componenten te maken.
+
+Uiteindelijk heb ik met slechts een simpele klik de pagina/repo gehost op mijn domein https://tumi-mundo.driezie.studio/. Deze bevindt zich nu in een repo op mijn subdomein. Verder heb ik nog wat kleine optimalisaties in de code aangebracht door overbodige spaties en regelafbrekingen te verwijderen.
 
 ### Wat heb je allemaal gedaan vandaag?
-- [x] Nieuwe issue vanuit de database gevonden, gereport bij [Justus](https://github.com/ju5tu5) zodat we toegang krijgen tot informatie waar we nog geen toegang van hadden.
-- [x] Fetch issue gefixed dat ik niet via de normale fetch methode de API verbinding kan maken. [Stackoverflow | node-fetch by Alex Stroescu](https://stackoverflow.com/questions/69087292/requirenode-fetch-gives-err-require-esm).
+- [x] Nieuw probleem in de database gevonden en gemeld bij [Justus](https://github.com/ju5tu5) om toegang te krijgen tot informatie waar we nog geen toegang toe hadden.
+- [x] Fetch-probleem opgelost waardoor ik geen normale fetch-methode kon gebruiken voor de API-verbinding. [Stackoverflow | node-fetch by Alex Stroescu](https://stackoverflow.com/questions/69087292/requirenode-fetch-gives-err-require-esm).
 - [x] [Styling aangepast in style.css](https://github.com/driezie/server-side-rendering-server-side-website/blob/main/public/style/style.css).
-- [x] Componenten aangemaakt voor de [playlist card](https://github.com/driezie/server-side-rendering-server-side-website/blob/main/views/components/playlist-card.ejs) en [story card](https://github.com/driezie/server-side-rendering-server-side-website/blob/main/views/components/story-card.ejs).
-
-
-
-
-
-
-
-
-
+- [x] Componenten gemaakt voor de [afspeellijstkaart](https://github.com/driezie/server-side-rendering-server-side-website/blob/main/views/components/playlist-card.ejs) en [verhaalkaart](https://github.com/driezie/server-side-rendering-server-side-website/blob/main/views/components/story-card.ejs).
 
 # Criteria
 _Definitions of done_
