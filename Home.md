@@ -96,12 +96,28 @@ Bij deze werklog heb ik een dagelijkse bericht vermeld op welke dag wat ik heb i
 
 ### Quick navigate
 
-- [Dag 1 t/m 5 | Sprint 7 | Datum 12-02-24 t/m 15-02-24]()
+- [Dag 4 t/m 8 | Datum 04-03-24 t/m 08-02-24]()
+- [Dag 11 | Datum 11-03-24]()
 
 # Logs
 
-## Dag 1 | Sprint 7 | Datum 12-02-24
+## Dag 4 t/m 8 | Datum 04-03-24 t/m 08-02-24
 > Geen commit beschikbaar
+In deze week heb ik met mijn groepje en de opdrachtgever een gesprek gehouden over waar de website over gaat en wat de belangrijke dingen zijn om te onthouden. Hierbij hebben we een briefing gemaakt en een debriefing. Deze debriefing hebben we uitgestuurd naar de opdrachtgever zodat de opdrachtgever hier doorheen kan kijken en kan bevestigen dat we de briefing goed hebben ingevuld en dat alles duidelijk is wat we uiteindelijk moeten maken.
+
+Hierna zijn we begonnen met schetsen. Ik heb zelf vor gekozen om het ontwerp van de app te herbouwen in Figma omdat het bouwen in Figma beter voor mij is en hoe ik sneller mijn ontwerp kan aanpassen en bewerken. Ik heb een schets gemaakt, een breakdownschets, een ULM-diagram en een sitemap met alle API calls.
+
+Hierna ben ik aan de slag gegaan met het programeren van de applicatie. Ik heb in deze paar dagenverschillende fouten gevonden in het data model. Hierbij heb ik samen met de oprachtgever (Suus) een fix uitgevoerd.
+
+
+
+
+
+
+
+
+
+
 
 
 
