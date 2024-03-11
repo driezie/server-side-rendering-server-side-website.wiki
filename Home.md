@@ -136,7 +136,7 @@ Nadat ik dit had opgelost, heb ik op school wat functies toegevoegd voor de URL-
 
 Thuis heb ik verder gewerkt aan de vormgeving van de pagina, zodat alles er goed uitzag. Ik heb CSS-code hergebruikt om mijn verhalen en afspeellijsten te stylen door CSS-eigenschappen te hergebruiken en hiervan componenten te maken.
 
-Uiteindelijk heb ik met slechts een simpele klik de pagina/repo gehost op mijn domein (tumi-mundo.driezie.studio)[https://tumi-mundo.driezie.studio/]. Deze bevindt zich nu in een repo op mijn subdomein. Verder heb ik nog wat kleine optimalisaties in de code aangebracht door overbodige spaties en regelafbrekingen te verwijderen.
+Uiteindelijk heb ik met slechts een simpele klik de pagina/repo gehost op mijn domein [tumi-mundo.driezie.studio](https://tumi-mundo.driezie.studio/). Deze bevindt zich nu in een repo op mijn subdomein. Verder heb ik nog wat kleine optimalisaties in de code aangebracht door overbodige spaties en regelafbrekingen te verwijderen.
 
 ### Wat heb je allemaal gedaan vandaag?
 - [x] Nieuw probleem in de database gevonden en gemeld bij [Justus](https://github.com/ju5tu5) om toegang te krijgen tot informatie waar we nog geen toegang toe hadden.
