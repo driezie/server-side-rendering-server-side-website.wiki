@@ -122,11 +122,10 @@ een fix uitgevoerd.
 ### Wat heb je allemaal gedaan vandaag?
 - [x] [Schetsen, breakdownschetsen, ULM-diagram,](https://github.com/driezie/server-side-rendering-server-side-website/wiki#2-ontwerpen-%EF%B8%8F).
 - [x] Schetsen uitgewerkt in Figma.
-- [x] Repositorie geforked vanuit [server-side-rendering-server-side-website](https://github.com/fdnd-task/server-side-rendering-server-side-website).
+- [x] [Repositorie](https://github.com/driezie/server-side-rendering-server-side-website) geforked vanuit [server-side-rendering-server-side-website](https://github.com/fdnd-task/server-side-rendering-server-side-website).
 - [x] Begin gemaakt aan API calls.
-- [x] Hosting gefixed via [Vercel](https://vercel.com/) zodat ik in 1 click kan hosten op mijn [mijn domain](https://tumi-mundo.driezie.studio/)
-- [x] Issue met gebruikers gefixed in de database samen met Suus.
-
+- [x] Hosting gefixed via [Vercel](https://vercel.com/) zodat ik in 1 click kan hosten op mijn [mijn domain](https://tumi-mundo.driezie.studio/).
+- [x] Issue met gebruikers gefixed in de database samen met Suus. (**Issue 1:** Language inside [story](https://fdnd-agency.directus.app/admin/content/tm_story) instead of in [playlist](https://fdnd-agency.directus.app/admin/content/tm_playlist). **Issue 2:** Audio voice settings instead of inside the profile of the audio speaker)
 
 ## Dag 11 | Datum 11-03-24
 > Geen commit beschikbaar
@@ -135,10 +134,10 @@ Vandaag heb ik gewerkt aan de styling van de website
 
 ### Wat heb je allemaal gedaan vandaag?
 - [x] Nieuwe issue vanuit de database gevonden, gereport bij [Justus](https://github.com/ju5tu5) zodat we toegang krijgen tot informatie waar we nog geen toegang van hadden.
-- [x] test
-- [x] test
-- [x] test
-- [x] test
+- [x] Fetch issue gefixed dat ik niet via de normale fetch methode de API verbinding kan maken. [Stackoverflow | node-fetch by Alex Stroescu](https://stackoverflow.com/questions/69087292/requirenode-fetch-gives-err-require-esm).
+- [x] [Styling aangepast in style.css](https://github.com/driezie/server-side-rendering-server-side-website/blob/main/public/style/style.css).
+- [x] Componenten aangemaakt voor de [playlist card](https://github.com/driezie/server-side-rendering-server-side-website/blob/main/views/components/playlist-card.ejs) en [story card](https://github.com/driezie/server-side-rendering-server-side-website/blob/main/views/components/story-card.ejs).
+
 
 
 
