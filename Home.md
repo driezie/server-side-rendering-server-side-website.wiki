@@ -105,7 +105,7 @@ Bij deze werklog heb ik een dagelijkse bericht vermeld op welke dag wat ik heb i
 > Geen commit beschikbaar
 
 In deze hebben ik, mijn groepje en de opdrachtgever een gesprek gehouden over waar de website
-over gaat en wat de belangrijke dingen zijn om houden. Hierbij hebben we een briefing gemaakt en
+over gaat en wat de belangrijke dingen zijn om onthouden. Hierbij hebben we een briefing gemaakt en
 een debriefing. Deze debriefing hebben we opgestuurd naar de opdrachtgever zodat zij deze
 debriefing in kan kijken en kan bevestigen of wij de briefing goed hebben ingevuld. Zo wordt voor
 iedereen duidelijk wat er uiteindelijk gemaakt moet worden.
@@ -114,6 +114,7 @@ Hierna zijn wij begonnen met schetsen. Ik heb er zelf voor gekozen om het ontwer
 herbouwen in Figma. Het bouwen in Figma is voor mij makkelijker zo kan ik namelijk sneller mijn
 ontwerp aanpassen en bewerken. Ik heb een schets gemaakt, een breakdownschets, een ULM-
 diagram en een sitemap met alle API calls.
+
 Hierna ben ik aan de slag gegaan met het programmeren van de applicatie. Ik heb in deze paar dagen
 verschillende fouten gevonden in het data model. Hierbij heb ik samen met de opdrachtgever (Suus)
 een fix uitgevoerd.
