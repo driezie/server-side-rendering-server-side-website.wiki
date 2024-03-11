@@ -129,6 +129,7 @@ een fix uitgevoerd.
 
 ## Dag 11 | Datum 11-03-24
 > Issue opgekost, Fetch probleem fix, styling aangepast, componenten gemaakt
+
 Vandaag heb ik een nieuw probleem gevonden in het datamodel. Ik kon de verbanden tussen de verhalen en de afspeellijsten niet zien. Ik ging ervan uit dat dit te maken had met rechtenproblemen, en dat bleek uiteindelijk ook zo te zijn. Samen met [Justus](https://github.com/ju5tu5) heb ik naar het probleem gekeken en het opgelost. Het verbaasde me wel dat de rest van mijn team met dezelfde database werkte, maar niemand had gemeld dat dit niet werkte, terwijl het een cruciaal probleem was.
 
 Nadat ik dit had opgelost, heb ik op school wat functies toegevoegd voor de URL-structuur, zodat je nu vanuit de afspeellijsten naar het verhaal kunt gaan door de afspeellijst-slug en vervolgens de verhaal-slug toe te voegen. Dit zorgt ervoor dat de URL van de pagina er beter uitziet en overzichtelijker is. Dit was ook een van de belangrijke punten die ik wilde afronden.
